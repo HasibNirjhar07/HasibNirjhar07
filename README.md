@@ -47,9 +47,9 @@
 ### ~/activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HasibNirjhar07/HasibNirjhar07/main/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HasibNirjhar07/HasibNirjhar07/main/profile-3d-contrib/profile-green-animate.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/HasibNirjhar07/HasibNirjhar07/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 </picture>
 
 <p>
